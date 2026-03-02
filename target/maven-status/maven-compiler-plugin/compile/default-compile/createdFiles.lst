@@ -1,0 +1,5 @@
+pl\luma\Models$Config.class
+pl\luma\Models$Installation.class
+pl\luma\Models.class
+pl\luma\LauncherEngine.class
+pl\luma\Models$Engine.class

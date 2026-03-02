@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="pl.luma.LauncherController"
+            prefWidth="900" prefHeight="560"
+            styleClass="root-pane">
+
+    <!-- SIDEBAR -->
+    <left>
+        <VBox styleClass="sidebar" prefWidth="220" spacing="0">
+            <VBox styleClass="logo-container" alignment="CENTER">
+                <padding><Insets top="36" bottom="24"/></padding>
+                <Label text="☽" styleClass="logo-icon"/>
+                <Label text="LumaClient" styleClass="logo-title"/>
+                <Label text="Minecraft 1.21.4" styleClass="logo-subtitle"/>
+            </VBox>
+
+            <Region styleClass="sidebar-separator"/>
+
+            <VBox styleClass="nav-menu" spacing="4">
+                <padding><Insets top="16" bottom="16" left="12" right="12"/></padding>
+                <Button text="🎮  Graj"       styleClass="nav-button, nav-button-active" maxWidth="Infinity" onAction="#onPlayButtonClicked"/>
+                <Button text="🧩  Mody"       styleClass="nav-button"                   maxWidth="Infinity" onAction="#onModsButtonClicked"/>
+                <Button text="⚙  Ustawienia" styleClass="nav-button"                   maxWidth="Infinity" onAction="#onSettingsButtonClicked"/>
+                <Button text="📋  Konsola"    styleClass="nav-button"                   maxWidth="Infinity" onAction="#onToggleConsoleClicked"/>
+            </VBox>
+
+            <Region VBox.vgrow="ALWAYS"/>
+            <Label fx:id="versionLabel" text="Minecraft 1.21.4" styleClass="sidebar-footer"
+                   alignment="CENTER" maxWidth="Infinity">
+                <padding><Insets bottom="16"/></padding>
+            </Label>
+        </VBox>
+    </left>
+
+    <!-- GŁÓWNA TREŚĆ -->
+    <center>
+        <VBox styleClass="main-content" spacing="0">
+
+            <HBox styleClass="topbar" alignment="CENTER_LEFT" spacing="12">
+                <padding><Insets top="16" bottom="16" left="24" right="24"/></padding>
+                <Label text="Panel Gracza" styleClass="page-title"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label text="Offline" styleClass="auth-badge"/>
+            </HBox>
+
+            <StackPane styleClass="hero-banner" prefHeight="160">
+                <VBox alignment="CENTER" spacing="6">
+                    <Label text="Gotowy do gry?" styleClass="hero-title"/>
+                    <Label text="Wypełnij dane i kliknij GRAJ" styleClass="hero-subtitle"/>
+                </VBox>
+            </StackPane>
+
+            <VBox styleClass="form-section" spacing="20">
+                <padding><Insets top="28" bottom="20" left="32" right="32"/></padding>
+
+                <VBox spacing="6">
+                    <Label text="NAZWA GRACZA" styleClass="form-label"/>
+                    <TextField fx:id="usernameField" promptText="Wpisz nick (max 16 znaków)"
+                               styleClass="luma-text-field" maxWidth="Infinity"/>
+                </VBox>
+
+                <VBox spacing="6">
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <Label text="PAMIĘĆ RAM" styleClass="form-label"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label fx:id="ramLabel" text="2.0 GB" styleClass="ram-value-label"/>
+                    </HBox>
+                    <Slider fx:id="ramSlider" styleClass="luma-slider"
+                            min="512" max="16384" value="2048" maxWidth="Infinity"/>
+                    <HBox>
+                        <Label text="512 MB" styleClass="slider-hint"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label text="16 GB" styleClass="slider-hint"/>
+                    </HBox>
+                </VBox>
+
+                <Button fx:id="playButton" text="GRAJ" styleClass="play-button"
+                        maxWidth="Infinity" onAction="#onPlayButtonClicked"/>
+
+                <VBox spacing="6">
+                    <ProgressBar fx:id="progressBar" maxWidth="Infinity" prefHeight="8"
+                                 styleClass="luma-progress"/>
+                    <Label fx:id="statusLabel" text="Wpisz nick i kliknij GRAJ"
+                           styleClass="status-label"/>
+                </VBox>
+            </VBox>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <VBox fx:id="consoleContainer" styleClass="console-section" spacing="6"
+                  visible="false" managed="false">
+                <padding><Insets bottom="12" left="32" right="32"/></padding>
+                <Label text="KONSOLA GRY" styleClass="form-label"/>
+                <TextArea fx:id="consoleArea" styleClass="luma-console"
+                          prefHeight="120" editable="false" wrapText="true"/>
+            </VBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

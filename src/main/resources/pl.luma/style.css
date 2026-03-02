@@ -1,0 +1,337 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   LumaClient – Dark Theme CSS
+   JavaFX 21 / CSS Level 1
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── Paleta kolorów ────────────────────────────────────────────────────── */
+/* Zmienne CSS (JavaFX 21 nie obsługuje var(), używamy literałów)
+   BG-DARKEST  : #0d0f12
+   BG-DARK     : #13161c
+   BG-MID      : #1a1e27
+   BG-CARD     : #20253000
+   ACCENT      : #7c3aed   (fiolet)
+   ACCENT-LITE : #a855f7
+   ACCENT-GLOW : rgba(124,58,237,0.35)
+   TEXT-PRIMARY: #e2e8f0
+   TEXT-MUTED  : #64748b
+   BORDER      : #2d3748
+   SUCCESS     : #10b981
+   ERROR       : #ef4444
+*/
+
+/* ── Root ───────────────────────────────────────────────────────────────── */
+.root-pane {
+    -fx-background-color: #0d0f12;
+}
+
+/* ── Sidebar ────────────────────────────────────────────────────────────── */
+.sidebar {
+    -fx-background-color: #13161c;
+    -fx-border-color: #2d3748;
+    -fx-border-width: 0 1 0 0;
+}
+
+.logo-container {
+    -fx-background-color: transparent;
+}
+
+.logo-icon {
+    -fx-text-fill: #a855f7;
+    -fx-font-size: 40px;
+    -fx-effect: dropshadow(gaussian, #7c3aed, 20, 0.6, 0, 0);
+}
+
+.logo-title {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-letter-spacing: 2px;
+}
+
+.logo-subtitle {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 11px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.sidebar-separator {
+    -fx-background-color: #2d3748;
+    -fx-pref-height: 1px;
+    -fx-max-height: 1px;
+}
+
+/* ── Nawigacja ──────────────────────────────────────────────────────────── */
+.nav-menu {
+    -fx-background-color: transparent;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-padding: 10 16 10 16;
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+}
+
+.nav-button:hover {
+    -fx-background-color: #20253a;
+    -fx-text-fill: #e2e8f0;
+}
+
+.nav-button-active {
+    -fx-background-color: linear-gradient(to right, #3b1f7a, #20253a);
+    -fx-text-fill: #e2e8f0;
+    -fx-border-color: #7c3aed;
+    -fx-border-width: 0 0 0 3px;
+}
+
+.sidebar-footer {
+    -fx-text-fill: #2d3748;
+    -fx-font-size: 10px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* ── Główna treść ───────────────────────────────────────────────────────── */
+.main-content {
+    -fx-background-color: #0d0f12;
+}
+
+/* ── Topbar ─────────────────────────────────────────────────────────────── */
+.topbar {
+    -fx-background-color: #13161c;
+    -fx-border-color: #2d3748;
+    -fx-border-width: 0 0 1 0;
+}
+
+.page-title {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.auth-badge {
+    -fx-background-color: #1a2744;
+    -fx-text-fill: #60a5fa;
+    -fx-font-size: 11px;
+    -fx-padding: 4 10 4 10;
+    -fx-background-radius: 20px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* ── Hero Banner ────────────────────────────────────────────────────────── */
+.hero-banner {
+    -fx-background-color: linear-gradient(to bottom right, #1a0a3a, #0d1526, #13161c);
+    -fx-border-color: #2d3748;
+    -fx-border-width: 0 0 1 0;
+}
+
+.hero-title {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-effect: dropshadow(gaussian, #7c3aed, 18, 0.5, 0, 0);
+}
+
+.hero-subtitle {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 13px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* ── Formularz ──────────────────────────────────────────────────────────── */
+.form-section {
+    -fx-background-color: transparent;
+}
+
+.form-label {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-letter-spacing: 1.5px;
+}
+
+/* ── TextField ──────────────────────────────────────────────────────────── */
+.luma-text-field {
+    -fx-background-color: #1a1e27;
+    -fx-text-fill: #e2e8f0;
+    -fx-prompt-text-fill: #4a5568;
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-padding: 12 16 12 16;
+    -fx-background-radius: 8px;
+    -fx-border-color: #2d3748;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1.5px;
+}
+
+.luma-text-field:focused {
+    -fx-border-color: #7c3aed;
+    -fx-background-color: #1e2235;
+    -fx-effect: dropshadow(gaussian, #7c3aed, 8, 0.3, 0, 0);
+}
+
+.luma-text-field:disabled {
+    -fx-opacity: 0.5;
+}
+
+/* ── Slider ─────────────────────────────────────────────────────────────── */
+.luma-slider .track {
+    -fx-background-color: #2d3748;
+    -fx-pref-height: 4px;
+    -fx-background-radius: 2px;
+}
+
+.luma-slider .thumb {
+    -fx-background-color: #7c3aed;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 18px;
+    -fx-pref-height: 18px;
+    -fx-effect: dropshadow(gaussian, #7c3aed, 8, 0.5, 0, 0);
+    -fx-cursor: hand;
+}
+
+.luma-slider .thumb:hover {
+    -fx-background-color: #a855f7;
+    -fx-effect: dropshadow(gaussian, #a855f7, 12, 0.6, 0, 0);
+}
+
+.luma-slider:disabled .thumb {
+    -fx-opacity: 0.4;
+}
+
+.ram-value-label {
+    -fx-text-fill: #a855f7;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+.slider-hint {
+    -fx-text-fill: #4a5568;
+    -fx-font-size: 10px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* ── Przycisk GRAJ ──────────────────────────────────────────────────────── */
+.play-button {
+    -fx-background-color: linear-gradient(to bottom right, #7c3aed, #5b21b6);
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-letter-spacing: 3px;
+    -fx-padding: 16 0 16 0;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, #7c3aed, 16, 0.4, 0, 4);
+}
+
+.play-button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #a855f7, #7c3aed);
+    -fx-effect: dropshadow(gaussian, #a855f7, 24, 0.5, 0, 6);
+    -fx-scale-x: 1.01;
+    -fx-scale-y: 1.01;
+}
+
+.play-button:pressed {
+    -fx-background-color: linear-gradient(to bottom right, #5b21b6, #4c1d95);
+    -fx-effect: dropshadow(gaussian, #7c3aed, 8, 0.3, 0, 2);
+    -fx-scale-x: 0.99;
+    -fx-scale-y: 0.99;
+}
+
+.play-button:disabled {
+    -fx-background-color: linear-gradient(to bottom right, #4a5568, #374151);
+    -fx-text-fill: #94a3b8;
+    -fx-effect: none;
+    -fx-cursor: default;
+}
+
+/* ── Progress Bar ───────────────────────────────────────────────────────── */
+.luma-progress {
+    -fx-accent: #7c3aed;
+    -fx-background-color: #1a1e27;
+    -fx-background-radius: 4px;
+    -fx-border-radius: 4px;
+}
+
+.luma-progress .bar {
+    -fx-background-color: linear-gradient(to right, #7c3aed, #a855f7);
+    -fx-background-radius: 4px;
+    -fx-background-insets: 0;
+}
+
+.luma-progress .track {
+    -fx-background-color: #1a1e27;
+    -fx-background-radius: 4px;
+    -fx-background-insets: 0;
+}
+
+/* ── Status Label ───────────────────────────────────────────────────────── */
+.status-label {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 12px;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+}
+
+/* ── Konsola ────────────────────────────────────────────────────────────── */
+.console-section {
+    -fx-background-color: transparent;
+}
+
+.luma-console {
+    -fx-background-color: #0a0c10;
+    -fx-text-fill: #4ade80;
+    -fx-font-family: "Consolas", "Courier New", monospace;
+    -fx-font-size: 11px;
+    -fx-border-color: #1a2744;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-border-width: 1px;
+    -fx-padding: 8 10 8 10;
+    -fx-control-inner-background: #0a0c10;
+}
+
+.luma-console .content {
+    -fx-background-color: #0a0c10;
+}
+
+/* ── ScrollBar (globalne ciemne style) ──────────────────────────────────── */
+.scroll-bar:vertical {
+    -fx-background-color: #13161c;
+    -fx-pref-width: 8px;
+}
+
+.scroll-bar:vertical .track {
+    -fx-background-color: #13161c;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #2d3748;
+    -fx-background-radius: 4px;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #4a5568;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-pref-height: 0;
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
